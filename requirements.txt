@@ -1,6 +1,6 @@
-fastapi
-uvicorn
-python-multipart
-PyMuPDF
-Pillow
-pytesseract
+fastapi==0.104.1
+uvicorn==0.23.2
+python-multipart==0.0.6
+PyMuPDF==1.23.7
+Pillow==10.1.0
+pytesseract==0.3.10
